@@ -1,0 +1,45 @@
+Screenshots of example executions (done using a [Unity Visualizer](https://github.com/h-philip/master-thesis-unity-visualizer))
+
+## Yard
+![2024-10-30_22-45-13](https://github.com/user-attachments/assets/de3fbc82-467b-4190-88d8-f453737fcae4)
+![2024-10-30_22-45-31](https://github.com/user-attachments/assets/2f035c12-2949-4058-a6bb-04ad5ca83c58)
+![2024-10-30_22-45-46](https://github.com/user-attachments/assets/78fb9bf3-443f-46c3-bb42-b2edf841cecf)
+![2024-10-30_22-45-55](https://github.com/user-attachments/assets/bb09e51b-c865-4373-87cc-091da22f041f)
+![2024-10-30_22-46-03](https://github.com/user-attachments/assets/fe03a154-ee89-4144-97ff-1c603fae7f27)
+![2024-10-30_22-46-16](https://github.com/user-attachments/assets/a33993da-18d1-4b66-aa9e-fceec45b4810)
+![2024-10-30_22-46-31](https://github.com/user-attachments/assets/2c79c6a3-2819-4fa3-afc5-013dfcde4fe9)
+![2024-10-30_22-46-55](https://github.com/user-attachments/assets/78ac1337-01ae-4daf-a016-e41d9c98d314)
+![2024-10-30_22-47-18](https://github.com/user-attachments/assets/d61cee81-2b1b-454f-8dc4-83754adf3fb4)
+
+## Industrial
+![2024-10-30_22-49-20](https://github.com/user-attachments/assets/8e374318-33c0-4356-8d97-381dbd62df8a)
+![2024-10-30_22-49-30](https://github.com/user-attachments/assets/9f62e1f8-34aa-4947-8699-1a5c4ecfb4f2)
+![2024-10-30_22-49-56](https://github.com/user-attachments/assets/499d0bf9-fd12-49f6-ae9a-42422c57709d)
+![2024-10-30_22-50-13](https://github.com/user-attachments/assets/c0eecd5f-ccd2-4c31-9d28-300481538fb8)
+![2024-10-30_22-50-30](https://github.com/user-attachments/assets/e7b64d76-db5e-46cd-8a99-a5463696354f)
+![2024-10-30_22-50-55](https://github.com/user-attachments/assets/c5a5d9a9-f8ff-4a5d-8eac-77fed619c9c2)
+![2024-10-30_22-51-11](https://github.com/user-attachments/assets/d36f6a1e-a6f6-4505-8a7b-5ab1d3fb8026)
+![2024-10-30_22-51-32](https://github.com/user-attachments/assets/3c2beb5a-93b1-4c4d-aa80-65087ea5a935)
+![2024-10-30_22-51-46](https://github.com/user-attachments/assets/f1f3b2e7-e122-4d26-8e68-89404d85d2be)
+
+## Random
+![2024-10-30_22-53-44](https://github.com/user-attachments/assets/c5352270-237e-40f3-8090-4053a5930a44)
+![2024-10-30_22-53-54](https://github.com/user-attachments/assets/3394155b-879f-4c28-a62c-9b32d08ea832)
+![2024-10-30_22-54-15](https://github.com/user-attachments/assets/fb0dfb20-2828-4c82-aa98-b262c6c92453)
+![2024-10-30_22-54-31](https://github.com/user-attachments/assets/627a42a7-7732-44e7-9422-44c2a11969e2)
+![2024-10-30_22-54-38](https://github.com/user-attachments/assets/539b96d4-fbf1-42dc-8ecc-2c3c7b797401)
+![2024-10-30_22-54-57](https://github.com/user-attachments/assets/77fa13b0-377a-4a5f-b169-d28387936c76)
+![2024-10-30_22-55-42](https://github.com/user-attachments/assets/1097973a-e1be-4c5c-a5c0-be3412c5b1b4)
+![2024-10-30_22-55-57](https://github.com/user-attachments/assets/b3321fb1-7645-473b-8145-e2ac77c947dd)
+![2024-10-30_22-56-21](https://github.com/user-attachments/assets/c3b16748-cd03-4222-8d6f-524fad281d19)
+
+## Streets
+![2024-10-30_22-58-07](https://github.com/user-attachments/assets/dfe7ec62-bdad-4034-829d-dba392e16ec2)
+![2024-10-30_22-58-33](https://github.com/user-attachments/assets/610d96f1-291a-46c8-a963-c28fe27757f2)
+![2024-10-30_22-58-58](https://github.com/user-attachments/assets/cb3be1f4-ff00-4a45-bf50-787e2f7d5eaf)
+![2024-10-30_22-59-16](https://github.com/user-attachments/assets/5607234a-d761-4b0b-9de3-6d4e70b8bd7d)
+![2024-10-30_22-59-26](https://github.com/user-attachments/assets/8685fcbb-fc3e-4a08-9da5-9dc6f2f59fa2)
+![2024-10-30_22-59-45](https://github.com/user-attachments/assets/434b5dc2-e367-4380-ba0e-84e4f8ad95d4)
+![2024-10-30_22-59-57](https://github.com/user-attachments/assets/8526a6de-8522-4fd2-a1e2-8c724fada62c)
+![2024-10-30_23-00-17](https://github.com/user-attachments/assets/1da3c2e4-c8d2-41b8-b158-41abb4d7adba)
+![2024-10-30_23-00-40](https://github.com/user-attachments/assets/a8719c34-8182-480d-a9e5-25621b96f868)
